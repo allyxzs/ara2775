@@ -1,0 +1,19 @@
+# ARA 2775 — Tracker · Dogs (local-first, no build step)
+# Dependencies (none required, but ignore if installed locally)
+node_modules/
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+# Logs and local data exports
+*.log
+observations-export*.json
+notes-export*.md
+# Build / coverage leftovers
+coverage/
+dist/
